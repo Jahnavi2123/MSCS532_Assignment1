@@ -11,15 +11,18 @@ def insertion_sort_desc(numbers):
 
 
 def main():
-    numbers = [15, 8, 27, 3, 19, 10]
+    n = int(input("Enter the number of elements: "))
 
-    print("Original array:")
-    print(numbers)
+    numbers = []
+
+    print("Enter the elements:")
+    for i in range(n):
+        numbers.append(int(input()))
 
     insertion_sort_desc(numbers)
 
     print("\nSorted array in monotonically decreasing order:")
-    print(numbers)
+    print(*numbers)
 
 
 if __name__ == "__main__":
